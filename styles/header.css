@@ -19,5 +19,6 @@ div:nth-child(3) {
 #secondary {
     padding-block: 14px;
     border: solid 1px var(--stroke-color);
-    boder-inline: none;
+    border-inline: none;
+    justify-content: space-between;
 }
