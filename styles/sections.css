@@ -27,7 +27,7 @@ section header {
         object-fit: cover;
     }
 
-    .card{
+   .card{
         border-radius: 4px;
         overflow: hidden;
         position: relative;
@@ -56,26 +56,25 @@ section header {
             
             h2{
                 margin-top: 8px;
-            }
+            } 
         }
-    }
+    } 
 }
 
 #weekly {
 
    &>div{
     grid-template-columns: repeat(4, 292px);
+    gap: 16px;
    }
 
 
     img {
     height: 160px;
-   } 
-}
+   }
 
-
-figure {
-    position: relative;
+   figure {
+    position:relative;
 
     .content-tag {
         position: absolute;
@@ -88,5 +87,8 @@ figure {
         margin-top: 8px;
         font-weight: 800;
     }
-
+   }
+ 
 }
+
+
